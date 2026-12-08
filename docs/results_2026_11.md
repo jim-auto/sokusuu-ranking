@@ -22,7 +22,7 @@
 
 ## 方針メモ
 
-- 収集: 2026-12-05。公開タイムライン／公開検索のみ。鍵垢のタイムラインは見に行っていない
+- 収集日: 2026-12-05、2026-12-08。公開タイムライン／公開検索のみ。鍵垢のタイムラインは見に行っていない
 - 本人の11月総括ツイートのみ採用（個別即報告の積み上げはしない）
 - **5即以上のみ掲載**
 - **鍵垢は掲載しない**
@@ -40,11 +40,11 @@
 - `@River_p823` は12即。⬛️・🟦・🟥・⬜️・🦌は箱、U🐰はその他
 - `@ao_nampa` は「11月6そ」。内訳なし（bioは🍐か📦）
 - `@sugi_ichiban` は「5即」＋職種列挙。絵文字なしなのでネト扱い
-- 5即未満の公開総括: `@motebody_pua` 4、`@midori_nanpa` 4、`@AcTWbnv88Z28901` 4（弾丸2・準2）、`@yutopua0807` 3、`@nonjin_ntst` 3、`@konamon_nampa` 2、`@kannen170` 1（準即）、`@Bonobo_2025` 0、`@taka_DTnmp` 0、`@10monjipua` 0、`@szk_pua` 0
+- 5即未満の公開総括: `@motebody_pua` 4、`@midori_nanpa` 4、`@AcTWbnv88Z28901` 4（弾丸2・準2）、`@yutopua0807` 3、`@nonjin_ntst` 3、`@konamon_nampa` 2、`@kannen170` 1（準即）、`@Bonobo_2025` 0、`@taka_DTnmp` 0、`@10monjipua` 0、`@szk_pua` 0、[`@pua_yossy`](https://x.com/pua_yossy/status/2127572107882336622) 3、[`@maya159r`](https://x.com/maya159r/status/2127521214868717980) 1、[`@tsuyumushi777`](https://x.com/tsuyumushi777/status/2128062599669690784) 0
 
 ## チャネル合計（5即以上）
 
-掲載15人・計159即。`@tora_maru005` の31即と `@ao_nampa` の6即は件数付き内訳なし。
+掲載16人・計164即。`@tora_maru005` の31即、`@ao_nampa` の6即、`@shin9suke` の5即は件数付きチャネル内訳なし。
 
 数値内訳がある13人（122即）の絵文字・チャネル:
 
@@ -73,5 +73,6 @@
 | 13 | @SFgzKAHifDvjfVu | Ren | 5 | ネト（📱4）、スト（1）、その他（某イベ1） | [link](https://x.com/SFgzKAHifDvjfVu/status/2127321087470145661) | 5即10ヶ月 |
 | 14 | @chinkawa2525 | ちんかわ | 5 | ネト（🔥5） | [link](https://x.com/chinkawa2525/status/2127675531894436011) | - |
 | 15 | @sugi_ichiban | 杉山先生@一番星プロジェクト | 5 | ネト（5） | [link](https://x.com/sugi_ichiban/status/2127011673190158526) | - |
+| 16 | @shin9suke | しんすけ@侍長期(受講済) | 5 | 謎（内訳なし） | [link](https://x.com/shin9suke/status/2127447259847737385) | - |
 
-公開総括の生データ 26件 / 5即以上 15件。
+公開総括の生データ 30件 / 5即以上 16件。
