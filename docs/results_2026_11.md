@@ -28,7 +28,6 @@
 - **鍵垢は掲載しない**
 - チャネル列は総括本文の絵文字内訳
 - 総括がない人は対象外（個別即の積み上げはしない）
-- `@Tinder_god_2` は10月・11月を1ツイートで列挙。11月欄の🍐6件を採用
 - `@chinkawa2525` は日付付き🔥5件の月次総括
 - `@tora_maru005` は31即。チャネルは多い順の名前のみで件数なし。アプリなし
 - `@itomakoto_pua` は「累計10即 スト9即 リアコミュ1即」。通算は使わない
@@ -44,12 +43,12 @@
 
 ## チャネル合計（5即以上）
 
-掲載16人・計164即。`@tora_maru005` の31即、`@ao_nampa` の6即、`@shin9suke` の5即は件数付きチャネル内訳なし。
+掲載15人・計158即。`@tora_maru005` の31即、`@ao_nampa` の6即、`@shin9suke` の5即は件数付きチャネル内訳なし。
 
-数値内訳がある13人の本人申告は計122即。チャネル別の延べ件数は123件で、`@SFgzKAHifDvjfVu` の申告合計5即に対し、表に記載した内訳が6件あるため1件差がある。
+数値内訳がある12人の本人申告は計116即。チャネル別の延べ件数は117件で、`@SFgzKAHifDvjfVu` の申告合計5即に対し、表に記載した内訳が6件あるため1件差がある。
 
 - スト: 🐶11・🦁6・🐙1・S2・件数のみ20
-- ネト: 🍐10・🍎7・🔥14・📱4・🥥2・🪩1・代打アポ2・件数のみ10
+- ネト: 🍐4・🍎7・🔥14・📱4・🥥2・🪩1・代打アポ2・件数のみ10
 - 箱: 🦾5・🧚1・🟦8・🟥3・⬛️1・⬜️2・🦌1
 - パス: 3
 - その他: 🈴コン2・リアコミュ1・某イベ1・💧2・🍵2・U🐰1
@@ -67,12 +66,11 @@
 | 7 | @bookmaker_2015 | とも | 10 | スト（🐶10） | [link](https://x.com/bookmaker_2015/status/2127339708497977398) | 5即11ヶ月 |
 | 8 | @kimura_pua | きむら | 10 | ネト（🔥6・🥥1）、箱（🦾3） | [link](https://x.com/kimura_pua/status/2127669024050077823) | 5即3ヶ月 |
 | 9 | @itomakoto_pua | 伊藤誠@キープ力上げ月間 | 10 | スト（9）、その他（リアコミュ1） | [link](https://x.com/itomakoto_pua/status/2127589443376976237) | 10即12ヶ月 |
-| 10 | @Tinder_god_2 | フェイタン@ペアーズ完全攻略tips発売 | 6 | ネト（🍐6） | [link](https://x.com/Tinder_god_2/status/2127420632371699712) | - |
-| 11 | @takataka_mind | タカタカ@NNKK | 6 | スト（🦁5・🐶1） | [link](https://x.com/takataka_mind/status/2127739697220989251) | - |
-| 12 | @ao_nampa | あお | 6 | 謎（内訳なし） | [link](https://x.com/ao_nampa/status/2127773651231723704) | - |
-| 13 | @SFgzKAHifDvjfVu | Ren | 5 | ネト（📱4）、スト（1）、その他（某イベ1） | [link](https://x.com/SFgzKAHifDvjfVu/status/2127321087470145661) | 5即10ヶ月 |
-| 14 | @chinkawa2525 | ちんかわ | 5 | ネト（🔥5） | [link](https://x.com/chinkawa2525/status/2127675531894436011) | - |
-| 15 | @sugi_ichiban | 杉山先生@一番星プロジェクト | 5 | ネト（5） | [link](https://x.com/sugi_ichiban/status/2127011673190158526) | - |
-| 16 | @shin9suke | しんすけ@侍長期(受講済) | 5 | 謎（内訳なし） | [link](https://x.com/shin9suke/status/2127447259847737385) | - |
+| 10 | @takataka_mind | タカタカ@NNKK | 6 | スト（🦁5・🐶1） | [link](https://x.com/takataka_mind/status/2127739697220989251) | - |
+| 11 | @ao_nampa | あお | 6 | 謎（内訳なし） | [link](https://x.com/ao_nampa/status/2127773651231723704) | - |
+| 12 | @SFgzKAHifDvjfVu | Ren | 5 | ネト（📱4）、スト（1）、その他（某イベ1） | [link](https://x.com/SFgzKAHifDvjfVu/status/2127321087470145661) | 5即10ヶ月 |
+| 13 | @chinkawa2525 | ちんかわ | 5 | ネト（🔥5） | [link](https://x.com/chinkawa2525/status/2127675531894436011) | - |
+| 14 | @sugi_ichiban | 杉山先生@一番星プロジェクト | 5 | ネト（5） | [link](https://x.com/sugi_ichiban/status/2127011673190158526) | - |
+| 15 | @shin9suke | しんすけ@侍長期(受講済) | 5 | 謎（内訳なし） | [link](https://x.com/shin9suke/status/2127447259847737385) | - |
 
-公開総括の生データ 30件 / 5即以上 16件。
+公開総括の生データ 29件 / 5即以上 15件。
